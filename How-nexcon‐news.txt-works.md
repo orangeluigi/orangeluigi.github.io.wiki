@@ -1,0 +1,1 @@
+nexcon-news.txt appears in Nexcon by using the Fetch extension from TurboWarp to fetch nexcon-news.txt in plain text, then displays it using the Animated Text Scratch Lab/TurboWarp extension.
